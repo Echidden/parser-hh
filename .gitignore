@@ -18,4 +18,5 @@
 *.swo
 *~
 
+mvnw.cmd
 src/
