@@ -1,3 +1,5 @@
+JMH S 39 com.example.demo.benchmark.MapBenchmark S 84 com.example.demo.benchmark.jmh_generated.MapBenchmark_concurrentHashMapWrite_jmhTest S 22 concurrentHashMapWrite S 10 Throughput I 1 4 A 1 1 1 E E E E E E E E E E E E E E U 7 SECONDS E E 
+JMH S 39 com.example.demo.benchmark.MapBenchmark S 82 com.example.demo.benchmark.jmh_generated.MapBenchmark_synchronizedMapWrite_jmhTest S 20 synchronizedMapWrite S 10 Throughput I 1 4 A 1 1 1 E E E E E E E E E E E E E E U 7 SECONDS E E 
 JMH S 46 com.example.demo.benchmark.CollectionBenchmark S 76 com.example.demo.benchmark.jmh_generated.CollectionBenchmark_forLoop_jmhTest S 7 forLoop S 11 AverageTime E A 1 1 1 E E E E E E E E E E E E E E U 12 MICROSECONDS E E 
 JMH S 46 com.example.demo.benchmark.CollectionBenchmark S 83 com.example.demo.benchmark.jmh_generated.CollectionBenchmark_parallelStream_jmhTest S 14 parallelStream S 11 AverageTime E A 1 1 1 E E E E E E E E E E E E E E U 12 MICROSECONDS E E 
 JMH S 46 com.example.demo.benchmark.CollectionBenchmark S 75 com.example.demo.benchmark.jmh_generated.CollectionBenchmark_stream_jmhTest S 6 stream S 11 AverageTime E A 1 1 1 E E E E E E E E E E E E E E U 12 MICROSECONDS E E 
